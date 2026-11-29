@@ -11,7 +11,7 @@
 -- ══════════════════════════════════════════════
 --  CONFIG
 -- ══════════════════════════════════════════════
-local KEY_URL     = "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/keys.txt"
+local KEY_URL     = "https://raw.githubusercontent.com/kiluameow1-wq/deltasuite/main/keys.txt"
 local SCRIPT_NAME = "DeltaSuite"
 local VERSION     = "v2.0"
 local DISCORD_URL = "discord.gg/YOUR_INVITE"
